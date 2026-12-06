@@ -2,6 +2,15 @@
 
 一个只在**判定清楚之后才动手**的安卓连点器。用无障碍手势点屏幕，用 MediaProjection 抓一帧判断卡面，**不截图落盘、不录像、不联网**。
 
+## 下载
+
+| 通道 | 地址 |
+|---|---|
+| GitHub Release（APK 直链） | https://github.com/minminminminhou/judge-clicker/releases/download/v28/judge-clicker-v28.apk |
+| 百度网盘（含 APK / 说明 / 源码 / 截图） | https://pan.baidu.com/s/1X-hu9i0mi0Op9J4KFfjIzA?pwd=qmc1 提取码 `qmc1`（永久有效） |
+
+APK 大小 107,077 字节，SHA-256 `595EC980335818C381E1C13D04BDBB1AEE63E0DA1395941E57D7FA2D08812B1E`。
+
 ## 它解决什么问题
 
 「忍道交锋」的挑战卡按品质和奖励箱数分档，只有 **S 品质 + 4 箱**值得保留，其余都该刷掉。但 S 卡和普通卡长得像、数字 4 和 8 在小图上极易看错，刷错一次就把 S/8 刷没了。
